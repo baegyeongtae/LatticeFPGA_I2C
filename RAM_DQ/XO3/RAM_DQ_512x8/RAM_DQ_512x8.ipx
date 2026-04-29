@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DiamondModule name="RAM_DQ_512x8" module="RAM_DQ_512x8" VendorName="Lattice Semiconductor Corporation" generator="IPexpress" date="2020 08 25 18:04:53.544" version="7.5" type="Module" synthesis="synplify" source_format="Verilog HDL">
+  <Package>
+		<File name="" type="" modified="2020 08 25 18:04:53.234"/>
+		<File name="RAM_DQ_512x8.lpc" type="lpc" modified="2020 08 25 18:04:51.564"/>
+		<File name="RAM_DQ_512x8.v" type="top_level_verilog" modified="2020 08 25 18:04:51.835"/>
+		<File name="RAM_DQ_512x8_tmpl.v" type="template_verilog" modified="2020 08 25 18:04:51.835"/>
+		<File name="d:/angelo/projects/2020/soft_i2c_master_and_slave_demo/fpga-rd-xxxx-soft_i2c_master_and_slave_demo/source/ram_dq/xo3/ram_dq_512x8/ram_dq_512x8_init.mem" type="mem" modified="2019 11 20 14:14:00.000"/>
+		<File name="tb_RAM_DQ_512x8_tmpl.v" type="testbench_verilog" modified="2020 08 25 18:04:51.838"/>
+  </Package>
+</DiamondModule>

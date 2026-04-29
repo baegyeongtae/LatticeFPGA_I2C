@@ -1,0 +1,51 @@
+[Device]
+Family=ecp5u
+PartType=LFE5U-85F
+PartName=LFE5U-85F-8BG381C
+SpeedGrade=8
+Package=CABGA381
+OperatingCondition=COM
+Status=S
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=RAM_DQ
+CoreRevision=7.5
+ModuleName=RAM_DQ_512x8
+SourceFormat=verilog
+ParameterFileVersion=1.0
+Date=03/26/2020
+Time=14:46:28
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+Address=512
+Data=8
+enByte=0
+ByteSize=9
+OutputEn=0
+ClockEn=0
+Optimization=Speed
+Reset=Sync
+Reset1=Sync
+Init=mem
+MemFile=d:/angelo/projects/2019/ice40_i2c_spi_ip/rd1140-diamond/testbench/ecp5/ram_dq_512x8/ram_dq_512x8_init.mem
+MemFormat=hex
+EnECC=0
+Pipeline=0
+Write=Normal
+init_data=0
+
+[FilesGenerated]
+d:/angelo/projects/2019/ice40_i2c_spi_ip/rd1140-diamond/testbench/ecp5/ram_dq_512x8/ram_dq_512x8_init.mem=mem
+
+[Command]
+cmd_line= -w -n RAM_DQ_512x8 -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00 -type ramdq -device LFE5U-85F -addr_width 9 -data_width 8 -num_words 512 -cascade -1 -memfile d:/angelo/projects/2019/ice40_i2c_spi_ip/rd1140-diamond/testbench/ecp5/ram_dq_512x8/ram_dq_512x8_init.mem -memformat hex -writemode NORMAL

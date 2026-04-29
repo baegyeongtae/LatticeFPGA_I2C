@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="LIFCL" date="2020 08 25 17:27:21" device="LIFCL-40" generator="ipgen" library="module" module="ram_dq" name="RAM_DQ_512x8" package="CABGA400" source_format="Verilog" speed="7_High-Performance_1.0V" vendor="latticesemi.com" version="1.1.1">
+ <Package>
+  <File modified="2020 08 25 17:27:21" name="rtl/RAM_DQ_512x8_bb.v" type="black_box_verilog"/>
+  <File modified="2020 08 25 17:27:21" name="RAM_DQ_512x8.cfg" type="cfg"/>
+  <File modified="2020 08 25 17:27:21" name="misc/RAM_DQ_512x8_tmpl.v" type="template_verilog"/>
+  <File modified="2020 08 25 17:27:21" name="misc/RAM_DQ_512x8_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2020 08 25 17:27:21" name="rtl/RAM_DQ_512x8.v" type="top_level_verilog"/>
+  <File modified="2020 08 25 17:27:21" name="constraints/RAM_DQ_512x8.ldc" type="timing_constraints"/>
+  <File modified="2020 08 25 17:27:21" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2020 08 25 17:27:21" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2020 08 25 17:27:21" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2020 08 25 17:27:21" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2020 03 31 02:51:27" name="testbench/tb_top.v" type="testbench_verilog"/>
+ </Package>
+</RadiantModule>

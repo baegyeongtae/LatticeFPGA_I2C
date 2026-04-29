@@ -1,0 +1,52 @@
+[Device]
+Family=latticeecp3
+PartType=LFE3-35EA
+PartName=LFE3-35EA-8FN484C
+SpeedGrade=8
+Package=FPBGA484
+OperatingCondition=COM
+Status=P
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=RAM_DQ
+CoreRevision=7.5
+ModuleName=RAM_DQ_512x8
+SourceFormat=Verilog HDL
+ParameterFileVersion=1.0
+Date=03/26/2020
+Time=15:17:38
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+Address=512
+Data=8
+enByte=0
+ByteSize=9
+outPipeline=0
+GSR=Enabled
+Reset=Sync
+MemFile=ram_dq_512x8_init.mem
+MemFormat=hex
+EnECC=0
+Write=Normal
+adPipeline=0
+inPipeline=0
+MOR=0
+Pad=0
+Optimization=Speed
+Pipeline=0
+
+[FilesGenerated]
+ram_dq_512x8_init.mem=mem
+
+[Command]
+cmd_line= -w -n RAM_DQ_512x8 -lang verilog -synth synplify -bus_exp 7 -bb -arch ep5c00 -type ramdq -device LFE3-35EA -addr_width 9 -data_width 8 -num_words 512 -writemode NORMAL -memfile ram_dq_512x8_init.mem -memformat hex -cascade -1

@@ -1,0 +1,52 @@
+[Device]
+Family=machxo3lf
+PartType=LCMXO3LF-9400C
+PartName=LCMXO3LF-9400C-6BG484C
+SpeedGrade=6
+Package=CABGA484
+OperatingCondition=COM
+Status=S
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=RAM_DQ
+CoreRevision=7.5
+ModuleName=RAM_DQ_512x8
+SourceFormat=Verilog HDL
+ParameterFileVersion=1.0
+Date=08/25/2020
+Time=18:04:51
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+Address=512
+Data=8
+enByte=0
+ByteSize=9
+OutputEn=0
+ClockEn=0
+Optimization=Speed
+Reset=Sync
+Reset1=Sync
+Init=mem
+MemFile=d:/angelo/projects/2020/soft_i2c_master_and_slave_demo/fpga-rd-xxxx-soft_i2c_master_and_slave_demo/source/ram_dq/xo3/ram_dq_512x8/ram_dq_512x8_init.mem
+MemFormat=hex
+EnECC=0
+Pipeline=0
+Write=Normal
+init_data=0
+no_init=0
+
+[FilesGenerated]
+d:/angelo/projects/2020/soft_i2c_master_and_slave_demo/fpga-rd-xxxx-soft_i2c_master_and_slave_demo/source/ram_dq/xo3/ram_dq_512x8/ram_dq_512x8_init.mem=mem
+
+[Command]
+cmd_line= -w -n RAM_DQ_512x8 -lang verilog -synth synplify -bus_exp 7 -bb -arch xo3c00f -type ramdq -device LCMXO3LF-9400C -addr_width 9 -data_width 8 -num_words 512 -cascade -1 -memfile d:/angelo/projects/2020/soft_i2c_master_and_slave_demo/fpga-rd-xxxx-soft_i2c_master_and_slave_demo/source/ram_dq/xo3/ram_dq_512x8/ram_dq_512x8_init.mem -memformat hex -writemode NORMAL
